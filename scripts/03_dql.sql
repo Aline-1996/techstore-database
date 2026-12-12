@@ -1,7 +1,8 @@
+
 -- TechStore - Script DQL (3FN)
 -- Consultas e relatórios relacionais
 
--- 1. Listar produtos com o respetivo nome da categoria
+-- 1. Listar produtos com o respectivo nome da categoria
 SELECT
     p.id_produto,
     p.nome_produto,
@@ -13,7 +14,7 @@ INNER JOIN categoria c
     ON p.id_categoria = c.id_categoria
 ORDER BY p.id_produto;
 
--- 2. Listar pedidos com nome do cliente e estado
+-- 2. Listar pedidos com nome do cliente e status
 SELECT
     pe.id_pedido,
     pe.data_pedido,
